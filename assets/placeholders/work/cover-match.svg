@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Match / Cover — placeholder</title><desc id="desc">Reserved layout asset, not a product screenshot, measured research result or final design.</desc>
+<rect x="34.0" y="34.0" width="1132" height="832" rx="27" fill="#EAF3F7" stroke="#CEDDE4" stroke-width="2"/>
+<rect x="68" y="68" width="1064" height="764" rx="18.9" fill="none" stroke="#9DBAC9" stroke-width="1.5" stroke-dasharray="7 6"/>
+<text x="600.0" y="100.0" font-family="Arial, sans-serif" text-anchor="middle" font-size="20" font-weight="600" letter-spacing="1" fill="#405D6B">PLACEHOLDER</text>
+<rect x="442.5" y="225.89999999999998" width="315.00000000000006" height="214.20000000000002" rx="16.2" fill="none" stroke="#9DBAC9" stroke-width="2.5"/><circle cx="666.78" cy="282.59999999999997" r="21.420000000000005" fill="#9DBAC9"/><path d="M 461.4 408.6 L 549.6 304.02 L 606.3 367.02 L 644.1 329.21999999999997 L 738.6 408.6" stroke="#9DBAC9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="600.0" y="576.0" font-family="Arial, sans-serif" text-anchor="middle" font-size="36" font-weight="600" fill="#183542">Match / Cover</text>
+<text x="600.0" y="648.0" font-family="Arial, sans-serif" text-anchor="middle" font-size="20" fill="#405D6B">cover-match · 1200 × 900</text>
+<text x="600.0" y="812" font-family="Arial, sans-serif" text-anchor="middle" font-size="16.0" fill="#405D6B">LOCAL PREVIEW ONLY</text>
+</svg>

@@ -1,0 +1,235 @@
+@import 'tailwindcss' source(none);
+@source "./*.tsx";
+:root {
+  --bg: #f6fafc;
+  --ink: #183542;
+  --muted: #405d6b;
+  --accent: #006d9f;
+  --line: #cedde4;
+  font:
+    16px/1.75 system-ui,
+    'Microsoft YaHei',
+    sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+button,
+select {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: default;
+}
+button,
+a,
+select,
+input {
+  min-height: 44px;
+}
+button,
+a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+a {
+  color: var(--accent);
+  font-weight: 500;
+}
+a:hover {
+  text-decoration: underline;
+  color: #005579;
+}
+:focus-visible {
+  outline: 3px solid #006d9f;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 3px white;
+}
+[tabindex='-1']:focus {
+  outline: none;
+  box-shadow: none;
+}
+[id] {
+  scroll-margin-top: 26px;
+}
+.wrap {
+  width: min(88%, 1280px);
+  margin: auto;
+}
+header {
+  height: 72px;
+  position: relative;
+  z-index: 5;
+}
+header a {
+  color: var(--ink);
+  font-size: 15px;
+  min-width: 44px;
+}
+header nav {
+  gap: clamp(12px, 3vw, 48px);
+}
+.skip {
+  position: absolute;
+  top: -80px;
+  background: white;
+  z-index: 10;
+}
+.skip:focus {
+  top: 0;
+}
+footer {
+  border-top: 1px solid var(--line);
+  padding: 28px 0;
+  font-size: 14px;
+}
+article {
+  width: min(90%, 790px);
+  margin: 30px auto 100px;
+  overflow-wrap: anywhere;
+}
+article h1 {
+  font-size: clamp(32px, 4vw, 56px);
+  line-height: 1.22;
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  margin: 16px 0 30px;
+}
+article h2 {
+  margin: 80px 0 26px;
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 600;
+  line-height: 1.4;
+}
+article h3 {
+  font-size: 21px;
+  font-weight: 600;
+  margin: 38px 0 14px;
+}
+article p,
+article li {
+  margin: 18px 0;
+  line-height: 1.95;
+  color: var(--muted);
+  font-size: 17px;
+}
+article strong {
+  color: var(--ink);
+}
+ul {
+  list-style: disc;
+}
+ol {
+  list-style: decimal;
+}
+article :is(ul, ol) {
+  padding-left: 22px;
+}
+article .eyebrow {
+  margin-top: 48px;
+}
+.toc {
+  border-block: 1px solid var(--line);
+  padding: 24px 0;
+  margin: 40px 0;
+}
+.toc a {
+  display: flex;
+  justify-content: start;
+  padding: 6px 0;
+}
+figure {
+  margin: 32px 0;
+  background: #e7f2f7;
+  padding: 32px 4%;
+  text-align: center;
+}
+.flow {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 0;
+}
+.flow span {
+  color: var(--accent);
+}
+.flow + .flow {
+  border-top: 1px solid #ccdee6;
+}
+figcaption,
+small {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+figcaption {
+  margin-top: 15px;
+}
+.tableWrap {
+  overflow: auto;
+}
+@media (max-width: 639px) {
+  .wrap {
+    width: calc(100% - 36px);
+  }
+  header a {
+    font-size: 13px;
+  }
+  article p,
+  article li {
+    font-size: 16px;
+  }
+  .flow {
+    flex-direction: column;
+    gap: 3px;
+  }
+  .flow span {
+    transform: rotate(90deg);
+  }
+}
+footer {
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.bio > a {
+  margin: 18px 18px 0 0;
+}
+
+:root {
+  --nav-height: 60px;
+}
+header.siteNav {
+  position: sticky;
+  top: 0;
+  height: var(--nav-height);
+  z-index: 8;
+  background: var(--bg);
+  box-shadow: 0 0 0 100vmax var(--bg);
+  clip-path: inset(0 -100vmax);
+  border-bottom: 1px solid var(--line);
+}
+body:has(.studyPage) header.siteNav {
+  background: white;
+  box-shadow: 0 0 0 100vmax white;
+}
+.homeSurface .siteNav {
+  margin-top: -36px;
+}
+.homeSurface #about,
+.homeSurface #research,
+article [id] {
+  scroll-margin-top: calc(var(--nav-height) + 12px);
+}
+@media (max-width: 760px) {
+  :root {
+    --nav-height: 52px;
+  }
+  .homeSurface .siteNav {
+    margin-top: -14px;
+  }
+  .homeSurface .work #work {
+    scroll-margin-top: 64px;
+  }
+}

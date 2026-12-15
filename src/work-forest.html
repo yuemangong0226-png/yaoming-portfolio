@@ -1,0 +1,98 @@
+<div class="viewport" id="viewport">
+  <main
+    class="composition"
+    id="composition"
+    aria-label="xBuilder 作品集交互演示"
+  >
+    <div class="tablet">
+      <div class="screen">
+        <div class="top">
+          <div class="brand">
+            <svg class="mark" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#0b8585" d="M2 6l5-4 5 4-5 5zM12 18l5-5 5 5-5 4z" />
+              <path
+                fill="#63bcb2"
+                d="M12 6l5-4 5 4-5 5zM2 18l5-5 5 5-5 4z"
+              /></svg
+            >xBuilder
+          </div>
+          <div class="project">
+            Forest Adventure <span style="color: #96a6a2">⌄</span>
+          </div>
+          <div class="topright">
+            <span class="tiny">● Saved</span
+            ><button class="run" id="run">▷ Run</button>
+          </div>
+        </div>
+        <div class="bodygrid">
+          <section class="editor">
+            <div class="tabs" id="tabs"></div>
+            <div class="editorbody" id="editorbody"></div>
+            <div class="codefoot">
+              <i class="dot"></i><span id="codeStatus">准备就绪</span>
+            </div>
+          </section>
+          <section class="stage">
+            <div class="stagehead">
+              <span>Preview</span><span>STAGE / 01</span>
+            </div>
+            <div class="stageview">
+              <canvas
+                id="stage"
+                width="520"
+                height="280"
+                aria-label="森林冒险游戏预览"
+              ></canvas>
+              <div class="hud" id="hud">Forest · Preview</div>
+            </div>
+            <div class="stagefoot">
+              <span>Forest Adventure</span
+              ><span id="stageStatus">等待运行</span>
+            </div>
+          </section>
+        </div>
+        <div class="tray">
+          <section class="sprites">
+            <div class="traytitle">
+              Sprites <span class="tiny" id="assetCount">1 sprite</span>
+            </div>
+            <div class="assets" id="assets"></div>
+          </section>
+          <section class="backdrops">
+            <div class="traytitle">
+              Stage <span class="tiny">Backdrops</span>
+            </div>
+            <div class="assets" id="backdrops"></div>
+          </section>
+        </div>
+      </div>
+    </div>
+    <button class="coplaunch" id="openCop">✦ Copilot</button>
+    <aside class="cop" id="cop" aria-label="悬浮 Copilot 对话">
+      <div class="cophead">
+        <span class="spark">✦</span> AI Copilot
+        <button class="close" id="closeCop" aria-label="关闭对话">×</button>
+      </div>
+      <div class="copbody" id="copbody"></div>
+      <div class="copfoot">
+        <form class="ask" id="ask">
+          <input
+            id="askText"
+            aria-label="继续提问"
+            placeholder="继续提问…"
+            maxlength="100"
+          /><button type="submit" aria-label="发送">➤</button>
+        </form>
+        <span class="copnote">已读取项目上下文 · 预设对话演示</span>
+      </div>
+    </aside>
+    <div class="bottom">
+      <div class="steps" id="steps"></div>
+      <div class="controls">
+        <button class="control" id="pause" aria-label="暂停自动演示">
+          Ⅱ 暂停</button
+        ><button class="control" id="replay">↻ 重播</button>
+      </div>
+    </div>
+  </main>
+</div>

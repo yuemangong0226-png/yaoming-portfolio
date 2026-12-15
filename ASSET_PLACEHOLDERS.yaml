@@ -1,0 +1,113 @@
+version: '5.3'
+scope: local-preview-only
+assets:
+  hero-art-a:
+    file: assets/placeholders/hero/hero-art-a.svg
+    width: 480
+    height: 480
+    state: preview
+  hero-xbuilder:
+    file: assets/placeholders/hero/hero-xbuilder.svg
+    width: 600
+    height: 420
+    state: preview
+  hero-match:
+    file: assets/placeholders/hero/hero-match.svg
+    width: 360
+    height: 540
+    state: preview
+  hero-art-b:
+    file: assets/placeholders/hero/hero-art-b.svg
+    width: 440
+    height: 520
+    state: preview
+  hero-film:
+    file: assets/placeholders/hero/hero-film.svg
+    width: 600
+    height: 360
+    state: deferred
+  hero-research:
+    file: assets/placeholders/hero/hero-research.svg
+    width: 480
+    height: 360
+    state: preview
+  cover-match:
+    file: assets/placeholders/work/cover-match.svg
+    width: 1200
+    height: 900
+    state: detail-only
+  cover-xbuilder:
+    file: assets/placeholders/work/cover-xbuilder.svg
+    width: 1200
+    height: 900
+    state: detail-only
+  match-interview:
+    file: assets/placeholders/work/match-interview.svg
+    width: 1200
+    height: 750
+    state: preview
+  match-recommend:
+    file: assets/placeholders/work/match-recommend.svg
+    width: 1200
+    height: 750
+    state: preview
+  match-lifecycle:
+    file: assets/placeholders/work/match-lifecycle.svg
+    width: 1200
+    height: 750
+    state: preview
+  xb-asset:
+    file: assets/placeholders/work/xb-asset.svg
+    width: 1200
+    height: 750
+    state: preview
+  xb-course:
+    file: assets/placeholders/work/xb-course.svg
+    width: 1200
+    height: 750
+    state: preview
+  xb-community:
+    file: assets/placeholders/work/xb-community.svg
+    width: 1200
+    height: 750
+    state: preview
+  cover-video:
+    file: assets/placeholders/projects/cover-video.svg
+    width: 1200
+    height: 750
+    state: deferred
+  video-workflow:
+    file: assets/placeholders/projects/video-workflow.svg
+    width: 1200
+    height: 750
+    state: deferred
+  video-controls:
+    file: assets/placeholders/projects/video-controls.svg
+    width: 1200
+    height: 750
+    state: deferred
+  trust-model:
+    file: assets/placeholders/research/trust-model.svg
+    width: 1200
+    height: 720
+    state: detail-only
+  profile-photo:
+    file: assets/placeholders/profile/profile-photo.svg
+    width: 600
+    height: 800
+    state: optional
+  demo-costume-a:
+    file: assets/original-demo/demo-costume-a.svg
+    width: 100
+    height: 120
+    state: demo-local
+  demo-costume-b:
+    file: assets/original-demo/demo-costume-b.svg
+    width: 100
+    height: 120
+    state: demo-local
+  demo-stage:
+    file: assets/original-demo/demo-stage.svg
+    width: 640
+    height: 400
+    state: demo-local

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="title desc">
+<title id="title">Research fragment — placeholder</title><desc id="desc">Reserved layout asset, not a product screenshot, measured research result or final design.</desc>
+<rect x="13.5" y="13.5" width="453" height="333" rx="11" fill="#EAF3F7" stroke="#CEDDE4" stroke-width="2"/>
+<rect x="27" y="27" width="426" height="306" rx="7.699999999999999" fill="none" stroke="#9DBAC9" stroke-width="1.5" stroke-dasharray="7 6"/>
+<text x="240.0" y="46.2" font-family="Arial, sans-serif" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="1" fill="#405D6B">PLACEHOLDER</text>
+<rect x="177.0" y="90.35999999999999" width="126.00000000000001" height="85.68" rx="6.6" fill="none" stroke="#9DBAC9" stroke-width="2.5"/><circle cx="266.712" cy="113.03999999999999" r="8.568000000000001" fill="#9DBAC9"/><path d="M 184.56 163.44 L 219.84 121.60799999999999 L 242.52 146.808 L 257.64 131.688 L 295.44 163.44" stroke="#9DBAC9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="240.0" y="230.4" font-family="Arial, sans-serif" text-anchor="middle" font-size="30" font-weight="600" fill="#183542">Research fragment</text>
+<text x="240.0" y="259.2" font-family="Arial, sans-serif" text-anchor="middle" font-size="12" fill="#405D6B">hero-research · 480 × 360</text>
+<text x="240.0" y="321" font-family="Arial, sans-serif" text-anchor="middle" font-size="9.600000000000001" fill="#405D6B">LOCAL PREVIEW ONLY</text>
+</svg>

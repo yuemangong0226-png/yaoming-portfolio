@@ -1,0 +1,239 @@
+<section class="demo" id="hero">
+  <button id="heroExpand" aria-expanded="false" aria-label="展开编辑器">
+    ⤢
+  </button>
+  <div class="hero-surface">
+    <div class="demo-head">
+      <div>
+        <div class="eyebrow">01 / OVERVIEW</div>
+        <h2>AI 游戏创作编辑器</h2>
+      </div>
+      <span class="tag">PLAYABLE</span>
+    </div>
+    <div class="shell">
+      <div class="bar hero-top">
+        <strong>xBuilder</strong
+        ><span class="hero-project">Forest Adventure</span
+        ><button id="heroReset" class="btn small ghost" aria-label="重置运行">
+          ↻
+        </button>
+      </div>
+      <div class="hero-main">
+        <div class="hero-left">
+          <div
+            class="hero-tabs"
+            id="heroTabs"
+            role="tablist"
+            aria-label="对象编辑标签"
+          ></div>
+          <div class="hero-pane" id="heroPane"></div>
+          <div class="hero-foot" id="heroFoot">● 准备就绪</div>
+        </div>
+        <div class="hero-right">
+          <div class="hero-preview">
+            <div class="hero-preview-head">
+              <span>Preview</span
+              ><button id="gameRun" class="btn primary small">▶ Run</button>
+            </div>
+            <div class="canvas-wrap">
+              <canvas
+                id="gameCanvas"
+                class="scene"
+                width="480"
+                height="270"
+                aria-label="森林冒险游戏预览"
+              ></canvas>
+              <div class="scene-label" id="gameLabel">STAGE / PREVIEW</div>
+            </div>
+          </div>
+          <div class="hero-resources">
+            <div class="hero-resource">
+              <h4>Sprites</h4>
+              <div class="hero-sprite-list" id="heroSprites"></div>
+            </div>
+            <div class="hero-resource">
+              <h4>Stage</h4>
+              <button id="heroStage" class="hero-object" aria-label="选择舞台">
+                <canvas width="96" height="60" id="heroStageThumb"></canvas
+                ><span>Stage</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="controls">
+        <button class="btn key" id="leftBtn" aria-label="向左">←</button
+        ><button class="btn key" id="rightBtn" aria-label="向右">→</button
+        ><button class="btn key" id="jumpBtn">↑ 跳跃</button
+        ><span class="grow"></span
+        ><span class="status" id="gameStatus">选择对象 · 编辑资源</span>
+      </div>
+    </div>
+    <p class="caption">
+      选中 Sprite 查看代码、造型及动画；选中 Stage
+      查看舞台代码与背景。运行体验为本地小游戏，代码为示意。
+    </p>
+  </div>
+</section>
+<section class="demo" id="assets">
+  <div class="demo-head">
+    <div>
+      <div class="eyebrow">02 / AI ASSETS</div>
+      <h2>游戏精灵生成与采用</h2>
+    </div>
+    <span class="tag">WORKFLOW</span>
+  </div>
+  <div class="shell">
+    <div class="bar">
+      <span>✳ &nbsp;Asset Library / Sprite Generator</span
+      ><span class="mono" style="font-size: 9px">SOFT 3D</span>
+    </div>
+    <div class="stepper">
+      <button class="step active" data-step="0">
+        <span class="index">01</span>素材库</button
+      ><button class="step" data-step="1">
+        <span class="index">02</span>设定与形象</button
+      ><button class="step" data-step="2">
+        <span class="index">03</span>造型与动画
+      </button>
+    </div>
+    <div id="assetPanel" class="panel"></div>
+  </div>
+  <p class="caption">
+    精灵生成流程原型 ·
+    素材检索、需求增强、候选图、子素材生成、视频片段抽帧及采用均为本地模拟。未接入真实模型、素材服务或
+    XGo 引擎。
+  </p>
+</section>
+<section class="demo" id="copilot">
+  <div class="demo-head">
+    <div>
+      <div class="eyebrow">03 / AI COPILOT</div>
+      <h2>编程指导与学习反馈</h2>
+    </div>
+    <span class="tag">HUMAN IN THE LOOP</span>
+  </div>
+  <div class="shell">
+    <div class="tabs">
+      <button class="tab active" data-cop="learn">知识学习</button
+      ><button class="tab" data-cop="help">编程求助</button>
+    </div>
+    <div class="task">
+      <div>
+        <span class="mono" style="font-size: 9px">LESSON 03 · LOOP</span
+        ><br /><b>让探险家重复移动 10 步，共 5 次</b>
+      </div>
+      <span class="chip" id="copProgress">0 / 50 步</span>
+    </div>
+    <div class="canvas-wrap">
+      <canvas
+        id="copCanvas"
+        class="scene"
+        width="480"
+        height="150"
+        style="aspect-ratio: 16/5"
+        aria-label="循环学习运行预览"
+      ></canvas>
+    </div>
+    <div class="bar">
+      <span>◈ Explorer.xgo</span
+      ><button id="copRun" class="btn primary small">▶ 运行验证</button>
+    </div>
+    <textarea
+      id="copCode"
+      class="code-edit"
+      spellcheck="false"
+      aria-label="示例代码"
+    >
+onStart => {
+  move 10
+}</textarea>
+    <div class="copilot">
+      <div class="cop-head">
+        <span class="spark">✳</span>Copilot <span class="grow"></span
+        ><span class="status">● 已读取当前任务与代码</span>
+      </div>
+      <p id="copMsg" aria-live="polite"></p>
+      <div class="row">
+        <button id="copAction" class="btn small"></button
+        ><button id="copReset" class="btn small ghost">重置练习</button
+        ><span class="grow"></span><span id="copStatus" class="status"></span>
+      </div>
+    </div>
+  </div>
+  <p class="caption">
+    按需提示、代码修改与运行反馈。仅解析演示用的 move / for range
+    语句；不连接真实 LLM 或 XGo 引擎。
+  </p>
+</section>
+<section class="demo" id="editor">
+  <div class="demo-head">
+    <div>
+      <div class="eyebrow">04 / EDITOR & COMMUNITY</div>
+      <h2>快捷配置与作品再创作</h2>
+    </div>
+    <span class="tag">INTERACTION</span>
+  </div>
+  <div class="shell">
+    <div class="tabs">
+      <button class="tab active" data-edit="quick">快捷操作面板</button
+      ><button class="tab" data-edit="remix">社区 Remix</button>
+    </div>
+    <div id="quickView">
+      <div class="bar">
+        <span>◈ Explorer</span>
+        <div class="right">
+          <button id="viewMode" class="btn small">地图编辑</button
+          ><button id="quickUndo" class="btn small" disabled>↶ 撤销</button>
+        </div>
+      </div>
+      <div class="canvas-wrap">
+        <canvas
+          id="quickCanvas"
+          class="scene"
+          width="480"
+          height="270"
+          aria-label="可拖动角色的编辑舞台"
+        ></canvas>
+        <div class="scene-label" id="quickLabel">STAGE / 选中角色</div>
+      </div>
+      <div class="quick-toolbar" id="quickTools"></div>
+      <div class="quick-fields" id="quickFields"></div>
+      <div class="controls">
+        <span class="status">拖动角色 / 角点缩放 · 数值同步</span
+        ><span class="grow"></span
+        ><button id="quickReset" class="btn small ghost">重置</button>
+      </div>
+    </div>
+    <div id="remixView" class="hidden">
+      <div class="bar">
+        <span id="releaseTitle">Forest Adventure · Release v1.0</span
+        ><span class="chip" id="releaseStatus">公开版本</span>
+      </div>
+      <div class="canvas-wrap">
+        <canvas
+          id="remixCanvas"
+          class="scene"
+          width="480"
+          height="270"
+          aria-label="Remix 游戏预览"
+        ></canvas>
+        <div class="scene-label" id="remixLabel">ORIGINAL / RELEASE</div>
+      </div>
+      <div class="quick-fields" id="remixFields">
+        <span>体验已发布作品，再创建自己的独立副本。</span>
+      </div>
+      <div class="controls">
+        <button class="btn small" id="remixPlay">↑ 体验跳跃</button
+        ><span class="grow"></span
+        ><button class="btn primary small" id="remixCreate">
+          ⑂ Remix 作品
+        </button>
+      </div>
+    </div>
+  </div>
+  <p class="caption">
+    独立快捷入口支持精确配置与可视化操作。Remix
+    保留原作品版本，副本中的修改互不影响。均为交互原型。
+  </p>
+</section>

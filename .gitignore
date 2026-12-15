@@ -1,0 +1,11 @@
+node_modules/
+dist/
+src/generated/
+reports/
+test-results/
+*.local*
+.env*
+private/
+Yaoming-Portfolio-V5.3-Fresh/
+deferred/
+*.log

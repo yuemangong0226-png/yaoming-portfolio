@@ -1,0 +1,494 @@
+{
+  "site": {
+    "id": "site",
+    "caseStudy": {
+      "role": "string",
+      "scope": "string",
+      "overview": "string",
+      "projects": "string",
+      "reflection": "string",
+      "drag": "string",
+      "chat": "string",
+      "portrait": "string",
+      "draft": "string",
+      "scene": "string",
+      "original": "string",
+      "corrected": "string",
+      "both": "string",
+      "one": "string",
+      "reject": "string",
+      "social": "string",
+      "benefit": "string",
+      "prompt": "string",
+      "context": "string",
+      "guided": "string",
+      "free": "string",
+      "source": "string",
+      "out": "string",
+      "path": "string",
+      "agency": "string"
+    },
+    "pending": "string",
+    "original": "string",
+    "time": "string",
+    "multiple": "string",
+    "single": "string",
+    "line": "string",
+    "duration": "string",
+    "self": "string",
+    "need": "string",
+    "badge": "string",
+    "logo": "string",
+    "navigation": [
+      {
+        "label": "string",
+        "href": "string"
+      }
+    ],
+    "skipLink": "string",
+    "workCta": "string",
+    "researchCta": "string",
+    "workEntry": "string",
+    "doiLabel": "string",
+    "returnWork": "string",
+    "returnResearch": "string",
+    "sectionIndex": "string",
+    "backToTop": "string",
+    "resumeLabel": "string",
+    "contactHeading": "string",
+    "emailLabel": "string",
+    "emailCopied": "string",
+    "emailCopyFailed": "string",
+    "notFoundTitle": "string",
+    "notFoundText": "string",
+    "homeLink": "string",
+    "errorText": "string",
+    "retryLabel": "string",
+    "conceptLabel": "string",
+    "demoExpand": "string",
+    "demoClose": "string",
+    "demoReset": "string",
+    "demoUnavailable": "string",
+    "researchFigureLabel": "string"
+  },
+  "home": {
+    "id": "home",
+    "route": "/",
+    "pageTitle": "string",
+    "description": "string",
+    "subtitle": "string",
+    "workHeading": "string",
+    "researchHeading": "string",
+    "workOrder": [
+      "string"
+    ],
+    "researchOrder": [
+      "string"
+    ],
+    "greeting": "string",
+    "primary": "string",
+    "secondary": "string",
+    "avatarAlt": "string",
+    "avatar": "portrait.webp",
+    "paper": {
+      "kicker": "string",
+      "journal": "string",
+      "credit": "string",
+      "read": "string",
+      "published": "string",
+      "hint": "string",
+      "touch": "string",
+      "open": "string",
+      "zoom": "string",
+      "close": "string",
+      "prev": "string",
+      "next": "string",
+      "page": "string"
+    }
+  },
+  "about": {
+    "id": "about",
+    "experienceEn": "string",
+    "educationEn": "string",
+    "profileEn": "string",
+    "profileTitle": "string",
+    "resumeTitle": "string",
+    "nameZh": "string",
+    "nameEn": "string",
+    "role": "string",
+    "section": "string",
+    "eyebrow": "string",
+    "profile": "string",
+    "photoAlt": "string",
+    "portrait": "string",
+    "frame": "string",
+    "experience": "string",
+    "education": "string",
+    "entries": [
+      {
+        "title": "string",
+        "role": "string",
+        "date": "string",
+        "description": "string",
+        "link": "string",
+        "route": "string"
+      }
+    ],
+    "connect": "string",
+    "contactTitle": "string",
+    "labels": [
+      "string"
+    ],
+    "resume": "string",
+    "download": "string",
+    "copy": "string",
+    "copied": "string",
+    "success": "string",
+    "failure": "string",
+    "back": "string",
+    "newTab": "string"
+  },
+  "assets": {
+    "id": "assets",
+    "assets": {
+      "hero-art-a": {
+        "kind": "string",
+        "caption": "string",
+        "alt": "string"
+      },
+      "hero-match": {
+        "kind": "string",
+        "caption": "string",
+        "alt": "string"
+      },
+      "hero-xbuilder": {
+        "kind": "string",
+        "caption": "string",
+        "alt": "string"
+      },
+      "hero-art-b": {
+        "kind": "string",
+        "caption": "string",
+        "alt": "string"
+      },
+      "hero-film": {
+        "kind": "string",
+        "caption": "string",
+        "alt": "string"
+      },
+      "hero-research": {
+        "kind": "string",
+        "caption": "string",
+        "alt": "string"
+      },
+      "cover-match": {
+        "rows": [
+          "string"
+        ],
+        "kind": "string",
+        "caption": "string",
+        "alt": "string"
+      },
+      "cover-xbuilder": {
+        "rows": [
+          "string"
+        ],
+        "kind": "string",
+        "caption": "string",
+        "alt": "string"
+      },
+      "match-interview": {
+        "rows": [
+          "string"
+        ],
+        "kind": "string",
+        "caption": "string",
+        "alt": "string"
+      },
+      "match-recommend": {
+        "rows": [
+          "string"
+        ],
+        "kind": "string",
+        "caption": "string",
+        "alt": "string"
+      },
+      "match-lifecycle": {
+        "rows": [
+          "string"
+        ],
+        "kind": "string",
+        "caption": "string",
+        "alt": "string"
+      },
+      "xb-asset": {
+        "rows": [
+          "string"
+        ],
+        "kind": "string",
+        "caption": "string",
+        "alt": "string"
+      },
+      "xb-course": {
+        "rows": [
+          "string"
+        ],
+        "kind": "string",
+        "caption": "string",
+        "alt": "string"
+      },
+      "xb-community": {
+        "rows": [
+          "string"
+        ],
+        "kind": "string",
+        "caption": "string",
+        "alt": "string"
+      },
+      "cover-video": {
+        "kind": "string",
+        "caption": "string",
+        "alt": "string"
+      },
+      "video-workflow": {
+        "kind": "string",
+        "caption": "string",
+        "alt": "string"
+      },
+      "video-controls": {
+        "kind": "string",
+        "caption": "string",
+        "alt": "string"
+      },
+      "trust-model": {
+        "kind": "string",
+        "caption": "string",
+        "alt": "string"
+      },
+      "profile-photo": {
+        "kind": "string",
+        "caption": "string",
+        "alt": "string"
+      },
+      "demo-costume-a": {
+        "kind": "string",
+        "caption": "string",
+        "alt": "string"
+      },
+      "demo-costume-b": {
+        "kind": "string",
+        "caption": "string",
+        "alt": "string"
+      },
+      "demo-stage": {
+        "kind": "string",
+        "caption": "string",
+        "alt": "string"
+      }
+    }
+  },
+  "match": {
+    "id": "match",
+    "route": "/work/match",
+    "pageTitle": "string",
+    "description": "string",
+    "eyebrow": "string",
+    "company": "string",
+    "role": "string",
+    "scope": "string",
+    "coverId": "cover-match",
+    "intro": "string",
+    "cardTitle": "string",
+    "cardDescription": "string",
+    "returnTo": "/#work",
+    "nextPage": "xbuilder"
+  },
+  "xbuilder": {
+    "id": "xbuilder",
+    "route": "/work/xbuilder",
+    "pageTitle": "string",
+    "description": "string",
+    "eyebrow": "string",
+    "company": "string",
+    "role": "string",
+    "scope": "string",
+    "coverId": "cover-xbuilder",
+    "intro": "string",
+    "cardTitle": "string",
+    "cardDescription": "string",
+    "returnTo": "/#work",
+    "nextPage": "match"
+  },
+  "research": {
+    "id": "ai-agent-trust",
+    "route": "/research/ai-agent-trust",
+    "pageTitle": "string",
+    "description": "string",
+    "eyebrow": "string",
+    "subtitle": "string",
+    "cardTitle": "string",
+    "cardDescription": "string",
+    "returnTo": "/#research",
+    "meta": "string",
+    "cardMeta": "string",
+    "cardEvidence": "string",
+    "doi": "https://doi.org/10.3389/fpsyg.2026.1886229"
+  },
+  "research-interaction": {
+    "id": "research-interaction",
+    "modelLabel": "string",
+    "reliabilityLabel": "string",
+    "trustLabel": "string",
+    "trustCoefficient": "number",
+    "sampleCount": "number",
+    "sampleLabel": "string",
+    "methodShort": "string",
+    "methodLabel": "string",
+    "variables": [
+      {
+        "id": "string",
+        "label": "string",
+        "english": "string",
+        "coefficient": "number",
+        "description": "string"
+      }
+    ],
+    "modelNote": "string"
+  },
+  "demos/match": {
+    "id": "match-demo",
+    "productLabel": "string",
+    "intro": "string",
+    "initialMessage": "string",
+    "selfQuestion": "string",
+    "selfOptions": [
+      {
+        "id": "string",
+        "label": "string"
+      }
+    ],
+    "needQuestion": "string",
+    "needOptions": [
+      {
+        "id": "string",
+        "label": "string"
+      }
+    ],
+    "otherLabel": "string",
+    "otherExample": "string",
+    "otherMappings": [
+      {
+        "input": "string",
+        "label": "string"
+      }
+    ],
+    "otherUnsupported": "string",
+    "otherPlaceholder": "string",
+    "confirmLabel": "string",
+    "sendLabel": "string",
+    "cancelLabel": "string",
+    "editLabel": "string",
+    "profileTitle": "string",
+    "selfLabel": "string",
+    "needLabel": "string",
+    "unknownLabel": "string",
+    "profileReady": "string",
+    "profileConfirm": "string",
+    "profileConfirmed": "string",
+    "recommendLabel": "string",
+    "recommendShared": "string",
+    "recommendAny": "string",
+    "resetTitle": "string",
+    "resetText": "string",
+    "resetConfirm": "string",
+    "privacyNote": "string",
+    "showcase": {
+      "time": "string",
+      "assistant": "string",
+      "assistantLabel": "string",
+      "progress": "string",
+      "percent": "string",
+      "greeting": "string",
+      "question": "string",
+      "answer": "string",
+      "followup": "string",
+      "pace": "string",
+      "multiple": "string",
+      "slow": "string",
+      "active": "string",
+      "explore": "string",
+      "space": "string",
+      "confirm": "string",
+      "placeholder": "string",
+      "interviewNumber": "string",
+      "interview": "string",
+      "brand": "string",
+      "dot": "string",
+      "subtitle": "string",
+      "today": "string",
+      "lead": "string",
+      "photoLabel": "string",
+      "photoScene": "string",
+      "name": "string",
+      "bio": "string",
+      "reasonTitle": "string",
+      "reason": "string",
+      "aboutTitle": "string",
+      "about": "string",
+      "hobby": "string",
+      "walk": "string",
+      "cafe": "string",
+      "rhythm": "string",
+      "tabToday": "string",
+      "tabMessages": "string",
+      "tabMe": "string",
+      "recommendNumber": "string",
+      "recommendation": "string",
+      "matchScene": "string",
+      "matchAvatar": "string",
+      "label": "string"
+    }
+  },
+  "demos/xbuilder": {
+    "id": "xbuilder-demo",
+    "productLabel": "string",
+    "projectName": "string",
+    "intro": "string",
+    "tabs": [
+      {
+        "id": "string",
+        "label": "string"
+      }
+    ],
+    "previewLabel": "string",
+    "spritesLabel": "string",
+    "stageLabel": "string",
+    "runLabel": "string",
+    "stopLabel": "string",
+    "readyLabel": "string",
+    "runningLabel": "string",
+    "completeLabel": "string",
+    "characterName": "string",
+    "costumes": [
+      {
+        "id": "string",
+        "label": "string",
+        "assetId": "string"
+      }
+    ],
+    "backdropId": "string",
+    "scriptLines": [
+      {
+        "text": "string",
+        "seconds": "number"
+      }
+    ],
+    "lineOptions": [
+      "string"
+    ],
+    "durationOptions": [
+      "number"
+    ],
+    "codeExample": "string"
+  }
+}

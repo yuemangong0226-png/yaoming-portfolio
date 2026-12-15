@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="540" viewBox="0 0 360 540" role="img" aria-labelledby="title desc">
+<title id="title">Interview fragment — placeholder</title><desc id="desc">Reserved layout asset, not a product screenshot, measured research result or final design.</desc>
+<rect x="13.5" y="13.5" width="333" height="513" rx="11" fill="#EAF3F7" stroke="#CEDDE4" stroke-width="2"/>
+<rect x="27" y="27" width="306" height="486" rx="7.699999999999999" fill="none" stroke="#9DBAC9" stroke-width="1.5" stroke-dasharray="7 6"/>
+<text x="180.0" y="46.2" font-family="Arial, sans-serif" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="1" fill="#405D6B">PLACEHOLDER</text>
+<rect x="117.0" y="156.96" width="126.00000000000001" height="85.68" rx="6.6" fill="none" stroke="#9DBAC9" stroke-width="2.5"/><circle cx="206.71200000000002" cy="179.64000000000001" r="8.568000000000001" fill="#9DBAC9"/><path d="M 124.56 230.04000000000002 L 159.84 188.20800000000003 L 182.52 213.40800000000002 L 197.64000000000001 198.288 L 235.44 230.04000000000002" stroke="#9DBAC9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="180.0" y="345.6" font-family="Arial, sans-serif" text-anchor="middle" font-size="22" font-weight="600" fill="#183542">Interview fragment</text>
+<text x="180.0" y="388.8" font-family="Arial, sans-serif" text-anchor="middle" font-size="12" fill="#405D6B">hero-match · 360 × 540</text>
+<text x="180.0" y="501" font-family="Arial, sans-serif" text-anchor="middle" font-size="9.600000000000001" fill="#405D6B">LOCAL PREVIEW ONLY</text>
+</svg>
