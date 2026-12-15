@@ -1,8 +1,6 @@
 import { test, expect } from '@playwright/test'
-import fs from 'node:fs'
 for (const width of [1440, 375, 320]) {
   test('Match V13 ' + width, async ({ page: p }) => {
-    test.skip(!fs.existsSync('match.local.json'))
     const errors = []
     p.on('pageerror', (e) => errors.push(e.message))
     await p.setViewportSize({ width, height: 900 })

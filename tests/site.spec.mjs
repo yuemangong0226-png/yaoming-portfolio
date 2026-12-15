@@ -11,7 +11,8 @@ test.beforeEach(({ page, baseURL }) => {
     if (r.status() >= 400) errors.push(r.url())
   })
   page.on('request', (r) => {
-    if (new URL(r.url()).origin !== new URL(baseURL).origin) errors.push(r.url())
+    if (new URL(r.url()).origin !== new URL(baseURL).origin)
+      errors.push(r.url())
   })
   page.on('console', (msg) => {
     if (['warning', 'error'].includes(msg.type()))
@@ -163,10 +164,8 @@ test('paper and profile', async ({ page: p }) => {
   await p.keyboard.press('Escape')
   await expect(p.locator('.paper-front')).toBeFocused()
   await expect(p.locator('.doi')).toHaveAttribute('href', data.research.doi)
-  await snap(p.locator('.about'), 'about')
-  await expect(p.locator('[download]')).toHaveCount(
-    fs.existsSync('about.local.json') ? 1 : 0,
-  )
+  await snap(p.locator('#about'), 'about')
+  await expect(p.locator('[download]')).toHaveCount(1)
 })
 test.describe('touch', () => {
   test.use({ hasTouch: true, viewport: { width: 320, height: 740 } })

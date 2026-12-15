@@ -1,7 +1,6 @@
 import { useLayoutEffect, useRef } from 'react'
 
 export async function matchTitles(): Promise<string[]> {
-  if (!['localhost', '127.0.0.1'].includes(location.hostname)) return []
   try {
     const res = await fetch('/_profile/match.json')
     if (res.ok && res.headers.get('content-type')?.includes('application/json'))

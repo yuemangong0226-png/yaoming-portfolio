@@ -3,9 +3,7 @@ import fs from 'node:fs'
 import { createHash } from 'node:crypto'
 import data from '../src/generated/data.json' with { type: 'json' }
 const a = data.about
-const profile = fs.existsSync('about.local.json')
-  ? JSON.parse(fs.readFileSync('about.local.json'))
-  : null
+const profile = JSON.parse(fs.readFileSync('public/_profile/info.json'))
 const sha = (bytes) => createHash('sha256').update(bytes).digest('hex')
 test.beforeEach(async ({ page }) => {
   await page.goto('/#about')
@@ -34,7 +32,7 @@ test('four independent entries, keyboard, detail links and return', async ({
     expect(await positions()).toEqual(before)
   }
   await expect(p.locator('.experience-panel:visible')).toHaveCount(4)
-  await p.locator('.about').screenshot({ path: 'reports/about-expanded.png' })
+  await p.locator('#about').screenshot({ path: 'reports/about-expanded.png' })
   for (let i = 0; i < 3; i++) {
     const link = panels.nth(i).locator('a')
     const [tab] = await Promise.all([p.waitForEvent('popup'), link.click()])
@@ -52,7 +50,6 @@ test('four independent entries, keyboard, detail links and return', async ({
 test('copy feedback, reset, legacy and unavailable paths', async ({
   page: p,
 }) => {
-  test.skip(!profile, 'Local profile is not installed')
   await p.evaluate(() => {
     Object.defineProperty(navigator, 'clipboard', {
       configurable: true,
@@ -97,7 +94,6 @@ test('copy feedback, reset, legacy and unavailable paths', async ({
 test('real portrait and exact original PDF, no unrequested download', async ({
   page: p,
 }) => {
-  test.skip(!profile, 'Local profile is not installed')
   const photo = p.locator('.film-image img')
   await photo.scrollIntoViewIfNeeded()
   await photo.evaluate((img) => img.decode())
@@ -105,7 +101,9 @@ test('real portrait and exact original PDF, no unrequested download', async ({
     await photo.evaluate((i) => [i.naturalWidth, i.naturalHeight]),
   ).toEqual([720, 1008])
   const image = await p.request.get(await photo.getAttribute('src'))
-  expect(sha(await image.body())).toBe(profile.photoHash)
+  expect(sha(await image.body())).toBe(
+    sha(fs.readFileSync('public/_profile/photo.webp')),
+  )
   expect(
     await p.evaluate(() =>
       performance
@@ -118,7 +116,9 @@ test('real portrait and exact original PDF, no unrequested download', async ({
     p.locator('#resume-download').click(),
   ])
   expect(download.suggestedFilename()).toBe('Yaoming-Gong-Resume.pdf')
-  expect(sha(fs.readFileSync(await download.path()))).toBe(profile.resumeHash)
+  expect(sha(fs.readFileSync(await download.path()))).toBe(
+    sha(fs.readFileSync('public/resume.pdf')),
+  )
   await download.delete()
   const denied = await p.request.get('/_profile/info.json', {
     headers: { Origin: 'https://example.org' },
@@ -144,7 +144,7 @@ test.describe('mobile and motion', () => {
     await expect(panel).toBeVisible()
     await p.locator('.experience-trigger').nth(2).tap()
     await p.waitForTimeout(400)
-    await p.locator('.about').screenshot({ path: 'reports/about-touch.png' })
+    await p.locator('#about').screenshot({ path: 'reports/about-touch.png' })
     expect(
       await p.evaluate(() => document.documentElement.scrollWidth - innerWidth),
     ).toBe(0)

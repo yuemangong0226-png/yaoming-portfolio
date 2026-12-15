@@ -28,15 +28,11 @@ npm run dev -- --port 5273 --strictPort
 
 ## 本地预览与公开版本
 
-首次克隆即可运行静态版。开发服务器和 `npm run preview` 还会读取本机可选配置，因此本机画面可能与公开版本不同。
+本地预览和 Cloudflare Pages 使用同一份已授权的公开资料。首页 About 展示照片、邮箱和微信，并提供 PDF 简历下载。Match 详情页包含四个独立的 V13 演示，保留 AI 访谈的屏幕适配。
 
-| 功能 | 配有本地资料时 | 仅发布静态目录 `dist/` 时 |
-| --- | --- | --- |
-| About | 可显示私照、联系方式和简历下载 | 不包含这些本地资料 |
-| Match 详情 | 可加载 V13 四个演示 | 使用备用演示 |
-| xBuilder | 首页预览和四项详情演示 | 同样可用，无需原始 HTML 文件 |
-
-本机配置见 [LOCAL.md](LOCAL.md)。请勿提交 `about.local.json`、`match.local.json`、`approval.local.json`、私人资料或企业原件。私有仓库中的文件一旦打包进公开网站，访客就可以下载。
+- `public/_profile/` 保存公开联系方式、照片、演示标题和四个经过适配的页面。
+- `public/resume.pdf` 是已授权的公开简历。构建时仅输出指定文件，清单见 [资源配置](scripts/local-profile.mjs)。
+- 不需要下载目录或本机私有配置。请勿提交本地配置、未批准资料或企业原件。网站上的公开文件可被访客下载。
 
 ## 检查与发布
 

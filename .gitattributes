@@ -1,0 +1,3 @@
+public/_profile/match-*.html -text -diff
+public/resume.pdf binary
+public/_profile/photo.webp binary

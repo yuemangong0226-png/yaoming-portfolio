@@ -1,4 +1,4 @@
-import { profileServer } from './scripts/local-profile.mjs'
+import { profileServer, emitProfile } from './scripts/local-profile.mjs'
 import fs from 'node:fs'
 import react from '@vitejs/plugin-react'
 import tailwind from '@tailwindcss/vite'
@@ -73,6 +73,7 @@ export default {
         if (file.replaceAll('\\', '/').includes('/src/generated/')) return []
       },
       generateBundle() {
+        emitProfile(this)
         for (const url of new Set(Object.values(data.approved)))
           this.emitFile({
             type: 'asset',

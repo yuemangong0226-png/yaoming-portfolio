@@ -186,7 +186,6 @@ export default function About() {
   const layout = useRef<HTMLDivElement>(null)
   const [details, set] = useState<Contacts | null>(null)
   useEffect(() => {
-    if (!['localhost', '127.0.0.1'].includes(location.hostname)) return
     const controller = new AbortController()
     fetch('/_profile/info.json', {
       signal: controller.signal,
