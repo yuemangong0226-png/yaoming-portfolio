@@ -1,17 +1,59 @@
-# Yaoming Portfolio · V5.3 全新工程交接包
+# 龚耀明 · 个人作品集
 
-**这是完整新建开发包，不是补丁，也不是已实现的网站。** 旧版本工程保留备份；解压至独立目录，由 Codex 从零初始化代码。无需复制任何旧工程源码或其他 ZIP。当前只授权本地开发，公网部署另行确认。
+中文 AI 产品经理作品集，包含哈啰 Match、七牛云 xBuilder 两段实习案例、AI 智能体信任研究和个人介绍。网站使用 React、TypeScript 和 Vite 构建，业务正文由 Markdown 驱动。交互演示在浏览器内运行，无需配置企业接口或模型密钥。
 
-## 文件导航
-- `AGENTS.md`：Codex 入口与最高约束；`docs/CODEX_TASK.md`：实施任务及分阶段交付；`docs/PRD.md`、`CONTENT.md`、`DESIGN_SPEC.md`、`TECH_SPEC.md`：范围、内容、视觉、工程规范。
-- `docs/WORK_DEMO.md`、`RESEARCH_INTERACTION.md`：交互任务、来源、状态、视觉要求；`ASSET_SECURITY.md`、`ACCEPTANCE.md`：资源许可、脱敏、验收。
-- `content/` 十个 Markdown：七个页面/公共/素材文件，两个 Demo 文件及研究交互配置。两段实习及研究详情正文与上版相同；About 无 Beyond Work。个人项目草稿在 `deferred/`，不构建、不展示。
-- `assets/placeholders/`：19 个原占位；`assets/original-demo/`：3 张原创示例 SVG（两个造型及一个场景），仅本地候选，非仓库素材；`ASSET_PLACEHOLDERS.yaml`：路径、尺寸与用途。
+## 本地启动
 
-## 直接发给 Codex
-请完整阅读 AGENTS.md、README.md、docs/ 全部规范、content/ 及素材清单。以本包为唯一基线，在全新目录从零开发，不继承旧代码，不删除旧工程。先做简短计划，然后按 CODEX_TASK.md 实现并运行完整本地网站。保持原定业务正文、Markdown 内容驱动与 V4.2 Hero，重点实现 V5.3 高保真正视手机/横屏 Work 交互、Research 可探索模型、About 立体工牌。产品演示禁止倾斜漂浮、无效动效、假按钮或真实企业 API。原 UI 与授权缺口如实标注，不把临时独立界面称为真实还原；先完成可运行的本地版本，其余模块不等待素材。最后执行全部适用验收，提供本地地址、截图及真实测试结果。不创建远程仓库、不推送、不部署公网。
+使用 Node.js 24 和 npm，在仓库根目录执行以下命令。
 
-## 后续维护
-- 普通正文改 `content/match.md`、`xbuilder.md`、`research.md`、`about.md` 等；Demo 文案和选项改 `content/demos/`，研究节点改 `research-interaction.md`。生成文件禁止手编。开发完成后 HMR 自动更新本地；公网更新须审批、重新构建并部署。
-- 正式图片授权后替换 `content/assets.md` 对应 ID 路径，不改组件；需要新行为才改代码。素材外部参考不进入网页构建。
-- 已知未完成：Match 原 UI 下载失败、原 Figma 无权限；七牛参考截图和源代码路径已核验，但代码/美术/标识许可仍需审核；首屏正式美术、本人照片/公开联系方式未提供；尚未实际实现网站和测试。未授权企业数据不随包提供。全部发布门禁在正式工程实现后才可测试，不等于已有授权。
+```sh
+npm ci
+npm run dev -- --port 5273 --strictPort
+```
+
+打开 [首页](http://127.0.0.1:5273/)，也可以直接访问 [Match](http://127.0.0.1:5273/work/match)、[xBuilder](http://127.0.0.1:5273/work/xbuilder) 和 [研究详情](http://127.0.0.1:5273/research/ai-agent-trust)。
+
+## 修改内容
+
+| 修改目标 | 文件入口 |
+| --- | --- |
+| 站点信息与首页文案 | [site.md](content/site.md)、[home.md](content/home.md) |
+| 实习案例正文 | [match.md](content/match.md)、[xbuilder.md](content/xbuilder.md) |
+| 研究正文与交互配置 | [research.md](content/research.md)、[research-interaction.md](content/research-interaction.md) |
+| 个人介绍与素材索引 | [about.md](content/about.md)、[assets.md](content/assets.md) |
+| Match 演示 | [演示配置](content/demos/match.md)、[首页组件](src/Match.tsx)、[详情框架](src/MatchFrame.tsx) |
+| xBuilder 演示 | [首页交互](src/work-forest.js)、[详情交互](src/lab.js)、[共用绘制逻辑](src/forest.js) |
+
+修改 Markdown 时保留文件头的字段名和内容结构。运行 `npm run content:check` 检查格式。开发服务器会重新生成内容，请勿直接编辑 `src/generated/` 或 `dist/`。
+
+## 本地预览与公开版本
+
+首次克隆即可运行静态版。开发服务器和 `npm run preview` 还会读取本机可选配置，因此本机画面可能与公开版本不同。
+
+| 功能 | 配有本地资料时 | 仅发布静态目录 `dist/` 时 |
+| --- | --- | --- |
+| About | 可显示私照、联系方式和简历下载 | 不包含这些本地资料 |
+| Match 详情 | 可加载 V13 四个演示 | 使用备用演示 |
+| xBuilder | 首页预览和四项详情演示 | 同样可用，无需原始 HTML 文件 |
+
+本机配置见 [LOCAL.md](LOCAL.md)。请勿提交 `about.local.json`、`match.local.json`、`approval.local.json`、私人资料或企业原件。私有仓库中的文件一旦打包进公开网站，访客就可以下载。
+
+## 检查与发布
+
+| 命令 | 用途 |
+| --- | --- |
+| `npm run lint` | 检查代码 |
+| `npm test` | 运行内容测试和 Playwright 浏览器测试。首次运行可先执行 `npx playwright install chromium` |
+| `npm run build` | 检查类型并生成静态目录 `dist/` |
+| `npm run audit` | 扫描项目和 Git 历史，输出当前文件摘要 |
+| `npm run build:release` | 校验本地人工审批记录，通过后执行构建 |
+
+发布前按 [素材安全规范](docs/ASSET_SECURITY.md) 和 [验收清单](docs/ACCEPTANCE.md) 复核公开内容。审批记录绑定项目文件摘要，修改 README 也会改变摘要。摘要变化后需重新核对变更并更新审批记录。
+
+### Cloudflare Pages
+
+连接 GitHub 私有仓库时，选择生产分支 `main`，构建命令填 `npm run build`，输出目录填 `dist`，Node.js 版本使用 24。
+
+**云端普通构建不会执行本地审批检查。** 开启自动部署后，请先在本机运行 `npm run build:release`，通过后再推送到生产分支。若开启分支预览，也要先检查预览内容的公开范围。
+
+部署后分别直接打开并刷新首页、两篇实习案例和研究详情，检查深层链接、交互演示及个人信息展示范围。
